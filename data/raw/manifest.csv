@@ -3,6 +3,8 @@ census/sub-est00int.csv,https://www2.census.gov/programs-surveys/popest/datasets
 census/sub-est1990s_tx.txt,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/2000-subcounties-evaluation-estimates/sc2000f_tx.txt,2026-12-08T23:30:20+00:00,533978,0d2645c5b2f6c4eec82bb3d530b2779950339a65df0889d9ad488ec23f7ecd7a
 census/sub-est2020int.csv,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/cities/sub-est2020int.csv,2026-12-08T23:30:22+00:00,9346716,b2c63bc23d9a2de337b8c197d569b506fef10b372c8f6c46f7c23cba8284c09e
 census/sub-est2025.csv,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025.csv,2026-12-08T23:30:22+00:00,7464556,e3508f5201465913476d4ddf91740f191f7977c9f2614a2a7e30b5fd22027934
+manual/lubbock_code_22.03_div2_rates.pdf,https://ecode360.com/38870909 [saved from browser],2026-12-08T23:38:13+00:00,156038,ad132b3888b52407037a18b9804c1830d5869ba8dfff2c9b61b6ad9d8e4669b3
+manual/lubbock_code_22.08_div2_conservation.pdf,https://ecode360.com/38871953 [saved from browser],2026-12-08T23:38:48+00:00,106097,123adc72685ead11b9c5abf52489ba23f0df77188b4ad3b4e93c105bfff72130
 noaa/climdiv_pdsi.txt,https://www.ncei.noaa.gov/pub/data/cirs/climdiv/climdiv-pdsidv-v1.0.0-20261207,2026-12-08T23:30:16+00:00,4449984,231af2020a242f503b49459016d6e6300ba4cb35e69b827931bdc4751d4a8519
 noaa/climdiv_phdi.txt,https://www.ncei.noaa.gov/pub/data/cirs/climdiv/climdiv-phdidv-v1.0.0-20261207,2026-12-08T23:30:18+00:00,4449984,ebbb07f06c1a0cab28c2abd724ec3da3e5243a293a2c26690f220ae9448d4a8b
 noaa/climdiv_sp12.txt,https://www.ncei.noaa.gov/pub/data/cirs/climdiv/climdiv-sp12dv-v1.0.0-20261207,2026-12-08T23:30:20+00:00,4618152,0ca0c55ef82d8a5b57a5a69fa5e0164357b192aa928ccd27a9415111f932c5a2

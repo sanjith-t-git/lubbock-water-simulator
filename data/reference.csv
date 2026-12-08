@@ -77,12 +77,22 @@ peak_day_use,2025,50189000,gallons/day,measured,"City of Lubbock Water & Wastewa
 peak_supply_capacity,2025,71350000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)",p. 11,City-stated. Table 2 of the same document lists 127.0 MGD production capacity; unexplained
 water_treated,2025,13330000000,gallons/year,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)",p. 11,
 water_meters,2025,104042,meters,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1","All classes, not households"
-rate_base_3_4_inch,2024-10-01,18.75,USD/month,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
-rate_0_1000,2024-10-01,0,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
-rate_1001_5000,2024-10-01,4.1,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
-rate_5001_10000,2024-10-01,7.15,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
-rate_10001_30000,2024-10-01,8.75,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
-rate_over_30000,2024-10-01,9.25,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+rate_base_3_4_inch,2024-10-01,18.75,USD/month,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
+rate_0_1000,2024-10-01,0,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
+rate_1001_5000,2024-10-01,4.1,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
+rate_5001_10000,2024-10-01,7.15,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
+rate_10001_30000,2024-10-01,8.75,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
+rate_over_30000,2024-10-01,9.25,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
+rate_base_3_4_inch,2026-10-01,19.4,USD/month,measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.084,Single-family residential
+rate_0_1000,2026-10-01,0,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(a),Single-family residential
+rate_1001_5000,2026-10-01,4.14,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(a),Single-family residential
+rate_5001_10000,2026-10-01,7.22,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(a),Single-family residential
+rate_10001_30000,2026-10-01,8.84,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(a),Single-family residential
+rate_over_30000,2026-10-01,9.34,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(a),Single-family residential
+rate_nonresidential_block1,2026-10-01,4.94,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(b),Customers averaging over 1 million gal/day pay block 1 on all use
+rate_nonresidential_block2,2026-10-01,6.74,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(b),
+rate_nonresidential_block3,2026-10-01,8.08,"USD/1,000 gal",measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.085(b),
+rate_base_10_inch,2026-10-01,1486.62,USD/month,measured,"City of Lubbock Code of Ordinances (as of Sept 22, 2026)",Sec. 22.03.084,
 datacenter_corva,,1500,gallons/day,assumed,"Company figure, via 806connect.com/data-centers",,Original source not checked
 datacenter_mid,,300000,gallons/day,assumed,"HARC study, secondhand",,Original source not checked
 datacenter_large,,4500000,gallons/day,assumed,"HARC study, secondhand",,Original source not checked

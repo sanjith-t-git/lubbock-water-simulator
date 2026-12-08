@@ -32,9 +32,9 @@ Xcel's Jones power plant.
 ### Things the model must handle
 1. **Use per person stepped down around 2007.** It averaged 183 gal/day in 2000-2006, 152 in
    2008-2014 and 136 in 2015-2025. The drop is mostly in summer and lasted through later dry
-   years, so the wet weather of 2007 doesn't explain it. City plans reportedly date a switch to
-   rising block rates to 2007 (from a search summary, not checked at the source). The timing
-   fits, but this does not prove the cause.
+   years, so the wet weather of 2007 doesn't explain it. The city
+   switched to rising block rates in 2007, then tightened them and limited lawn watering to two
+   days a week in 2017 (city code, sec. 22.08.039). The timing fits, but doesn't prove the cause.
    *Consequence:* a smooth trend from 2000 would be wrong. Compare a level shift with a 2008 start.
 2. **1997 looks misreported.** Its monthly pattern has almost no relationship to temperature
    (correlation 0.03). Drop it from any test using data from 1990 onward.
@@ -51,11 +51,24 @@ The 1990s estimates are 4.5% too low by 2000, another reason to prefer the 2000+
 Limit: the water system also serves people outside the city, so per-person figures here run a
 little high (the city reports 128 gal/day for 2025; we get 135).
 
-## 4. Water rates: usable, one update needed
-The March 2026 bond statement gives the single-family rates in effect since October 1, 2024:
-$18.75 base (3/4-inch meter, first 1,000 gal included), then $4.10, $7.15, $8.75 and $9.25 per
-1,000 gal. A search result reports slightly higher rates from October 1, 2026 ($19.40 base).
-The city code site blocks scripts, so that needs a manual check.
+## 4. Water rates: usable
+From the city code, effective October 1, 2026 (measured):
+
+| Single-family use | Rate |
+|---|---|
+| Base charge, 3/4-inch meter, first 1,000 gal included | $19.40/month |
+| 1,001-5,000 gal | $4.14 per 1,000 gal |
+| 5,001-10,000 gal | $7.22 |
+| 10,001-30,000 gal | $8.84 |
+| Over 30,000 gal | $9.34 |
+
+Other customers pay $4.94, $6.74 or $8.08 per 1,000 gal, depending on how far use rises above
+their own September-February average.
+
+**What a data center would pay.** A commercial facility averaging more than 1 million gal/day
+counts as "industrial" and pays $4.94 on all its water. A smaller one with steady year-round use
+would also pay mostly $4.94; one that uses more in summer for cooling would pay more. This
+assumes standard city rates: a special contract or the proposed reservation fee would change it.
 
 TWDB's split of use by customer type is **not reliable**: single-family use goes from 6.1 to
 10.6 billion gal between 2016 and 2024 while commercial falls by more than half. The household
@@ -93,10 +106,11 @@ From the final 2026 regional plan (modeled). All values and page numbers are in
   all of June 1998, so we don't treat 58.4 as a historical maximum.
 
 ## Manual downloads
-Save to `data/raw/manual/`. Neither blocks the forecast.
-1. **Current water rates:** open https://ecode360.com/38870909 in a browser and save as PDF.
-   Needed by Day 5.
-2. **City Strategic Water Supply Plan** (published July 2025; an update was due March 2026), from
-   mylubbock.us. Use this, not the 2018 plan. Optional: it may explain the 71.35 / 127 conflict.
+Done: water rates and conservation plan, saved from ecode360.com in a browser (the site blocks
+scripts). Both are in `data/raw/manual/`.
 
-The July 2026 council slides are no longer needed.
+Optional: the city's Strategic Water Supply Plan (published July 2025; an update was due March
+2026), from mylubbock.us. Use this, not the 2018 plan. It may explain the 71.35 / 127 conflict.
+
+The July 2026 council slides are no longer needed. As of December 8, 2026, the code site's list of
+new laws does not include the data center water reservation fee.
