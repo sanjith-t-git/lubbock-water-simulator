@@ -64,6 +64,9 @@ lake7_total_cost,,482917000,Sept 2023 USD,modeled,Final 2026 Llano Estacado Regi
 lake7_annual_cost,,34398000,Sept 2023 USD/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",Includes debt service at 3.5% (20 yr; 40 yr for the reservoir) and operations
 lake7_yield_plan,,8300,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",State-required water availability model
 lake7_yield_city,,11975,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Comment responses, PDF p. 1010",City's figure from its 2025 supply plan; counts playa stormwater
+lake7_total_cost_city,2026,528450000,USD,modeled,"Lubbock Lights, Dec 8, 2026",https://lubbocklights.com/lubbock-city-council-dec-8-2026/,"City estimate, as reported"
+lake7_service_year,,2034,year,modeled,"Lubbock Lights, Dec 8, 2026",https://lubbocklights.com/lubbock-city-council-dec-8-2026/,City target; filling would start in 2032
+reservation_fee_share,2026,0.2,share of estimated cost at block 1 rate,measured,"Lubbock Lights, Dec 8, 2026",https://lubbocklights.com/lubbock-city-council-dec-8-2026/,"Adopted; applies at 100,000+ gal/day"
 average_day_use,2021,34457140,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
 peak_day_use,2021,47751000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
 average_day_use,2022,37110000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",

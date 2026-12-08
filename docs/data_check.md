@@ -114,5 +114,8 @@ https://ecode360.com/38871953 and choose Download. No code depends on them: the 
 Optional: the city's Strategic Water Supply Plan (published July 2025; an update was due March
 2026), from mylubbock.us. Use this, not the 2018 plan. It may explain the 71.35 / 127 conflict.
 
-The July 2026 council slides are no longer needed. As of December 8, 2026, the code site's list of
-new laws does not include the data center water reservation fee.
+The July 2026 council slides are no longer needed.
+
+**Update, December 8, 2026:** the council adopted the water reservation fee (see
+[presets.md](presets.md)). The city now estimates Lake 7 at $528.45 million, with service by 2034,
+according to [Lubbock Lights](https://lubbocklights.com/lubbock-city-council-dec-8-2026/).
