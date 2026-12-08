@@ -20,3 +20,7 @@ python3.11 -m venv .venv
 - `scripts/download.py` fetches every source and records its URL, date and checksum in `data/raw/manifest.csv`
 - `src/lubbock_water/` has unit conversions and data loaders
 - `data/reference.csv` has every cited figure with its source, page and label (measured, modeled or assumed)
+
+## License
+Code is under the [MIT License](LICENSE). Data in `data/raw/` comes from the agencies listed in
+`data/raw/manifest.csv` and is not covered by it.

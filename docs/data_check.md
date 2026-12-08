@@ -107,7 +107,9 @@ From the final 2026 regional plan (modeled). All values and page numbers are in
 
 ## Manual downloads
 Done: water rates and conservation plan, saved from ecode360.com in a browser (the site blocks
-scripts). Both are in `data/raw/manual/`.
+scripts). The PDFs are not in this repo; to get them, open https://ecode360.com/38870909 and
+https://ecode360.com/38871953 and choose Download. No code depends on them: the rates are in
+`data/reference.csv`.
 
 Optional: the city's Strategic Water Supply Plan (published July 2025; an update was due March
 2026), from mylubbock.us. Use this, not the 2018 plan. It may explain the 71.35 / 127 conflict.

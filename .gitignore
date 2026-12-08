@@ -9,3 +9,5 @@ data/processed/
 data/raw/census/
 data/raw/plan/
 data/raw/noaa/climdiv_*.txt
+# Saved by hand from ecode360.com; not republished here (links in data/raw/manifest.csv)
+data/raw/manual/*.pdf
