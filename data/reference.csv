@@ -1,0 +1,88 @@
+key,year,value,unit,label,source,location,note
+plan_demand_total,2030,73192,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Includes non-potable reuse customers
+plan_demand_total,2040,72056,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Includes non-potable reuse customers
+plan_demand_total,2050,77919,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Includes non-potable reuse customers
+plan_demand_total,2060,83144,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Includes non-potable reuse customers
+plan_demand_total,2070,91144,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Includes non-potable reuse customers
+plan_demand_total,2080,99716,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Includes non-potable reuse customers
+plan_supply_lake_alan_henry,2030,8000,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lake_alan_henry,2040,7700,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lake_alan_henry,2050,7400,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lake_alan_henry,2060,7100,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lake_alan_henry,2070,6800,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lake_alan_henry,2080,6500,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_bailey_county,2030,2500,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_bailey_county,2040,2050,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_bailey_county,2050,1601,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_bailey_county,2060,1151,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_bailey_county,2070,0,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_bailey_county,2080,0,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lamb_county,2030,2500,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lamb_county,2040,2050,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lamb_county,2050,1601,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lamb_county,2060,1151,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lamb_county,2070,0,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_lamb_county,2080,0,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_crmwa,2030,30511,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_crmwa,2040,30019,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_crmwa,2050,26599,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_crmwa,2060,23111,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_crmwa,2070,22177,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_crmwa,2080,21306,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",
+plan_supply_reuse,2030,19040,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Non-potable
+plan_supply_reuse,2040,12320,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Non-potable
+plan_supply_reuse,2050,12320,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Non-potable
+plan_supply_reuse,2060,10080,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Non-potable
+plan_supply_reuse,2070,10080,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Non-potable
+plan_supply_reuse,2080,10080,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Non-potable
+plan_supply_total,2030,62551,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Table 3-9 (p. 3-16) disagrees; see docs/data_check.md
+plan_supply_total,2040,54139,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Table 3-9 (p. 3-16) disagrees; see docs/data_check.md
+plan_supply_total,2050,49521,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Table 3-9 (p. 3-16) disagrees; see docs/data_check.md
+plan_supply_total,2060,42593,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Table 3-9 (p. 3-16) disagrees; see docs/data_check.md
+plan_supply_total,2070,39057,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Table 3-9 (p. 3-16) disagrees; see docs/data_check.md
+plan_supply_total,2080,37886,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-2, p. 4-12",Table 3-9 (p. 3-16) disagrees; see docs/data_check.md
+plan_need,2030,10641,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-1, p. 4-5",Table 4-2 differs in 2070 and 2080
+plan_need,2040,17916,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-1, p. 4-5",Table 4-2 differs in 2070 and 2080
+plan_need,2050,28398,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-1, p. 4-5",Table 4-2 differs in 2070 and 2080
+plan_need,2060,40551,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-1, p. 4-5",Table 4-2 differs in 2070 and 2080
+plan_need,2070,51497,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-1, p. 4-5",Table 4-2 differs in 2070 and 2080
+plan_need,2080,61240,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 4-1, p. 4-5",Table 4-2 differs in 2070 and 2080
+plan_population_lubbock,2030,300165,people,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"WUG Population report, PDF p. 509",
+plan_population_lubbock,2040,333391,people,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"WUG Population report, PDF p. 509",
+plan_population_lubbock,2050,367043,people,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"WUG Population report, PDF p. 509",
+plan_population_lubbock,2060,409890,people,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"WUG Population report, PDF p. 509",
+plan_population_lubbock,2070,455805,people,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"WUG Population report, PDF p. 509",
+plan_population_lubbock,2080,505009,people,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"WUG Population report, PDF p. 509",
+plan_demand_lubbock_only,2030,52502,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+plan_demand_lubbock_only,2040,58086,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+plan_demand_lubbock_only,2050,63949,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+plan_demand_lubbock_only,2060,71414,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+plan_demand_lubbock_only,2070,79414,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+plan_demand_lubbock_only,2080,87986,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+lake7_facilities_cost,,304865000,Sept 2023 USD,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",
+lake7_total_cost,,482917000,Sept 2023 USD,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",
+lake7_annual_cost,,34398000,Sept 2023 USD/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",Includes debt service at 3.5% (20 yr; 40 yr for the reservoir) and operations
+lake7_yield_plan,,8300,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",State-required water availability model
+lake7_yield_city,,11975,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Comment responses, PDF p. 1010",City's figure from its 2025 supply plan; counts playa stormwater
+average_day_use,2021,34457140,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+peak_day_use,2021,47751000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+average_day_use,2022,37110000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+peak_day_use,2022,54000000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+average_day_use,2023,35080000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+peak_day_use,2023,51784000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+average_day_use,2024,36013759,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+peak_day_use,2024,51425000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+average_day_use,2025,36510000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+peak_day_use,2025,50189000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1",
+peak_supply_capacity,2025,71350000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)",p. 11,City-stated. Table 2 of the same document lists 127.0 MGD production capacity; unexplained
+water_treated,2025,13330000000,gallons/year,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)",p. 11,
+water_meters,2025,104042,meters,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1","All classes, not households"
+rate_base_3_4_inch,2024-10-01,18.75,USD/month,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+rate_0_1000,2024-10-01,0,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+rate_1001_5000,2024-10-01,4.1,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+rate_5001_10000,2024-10-01,7.15,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+rate_10001_30000,2024-10-01,8.75,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+rate_over_30000,2024-10-01,9.25,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","In effect Mar 2026; a change on Oct 1, 2026 is reported but unverified"
+datacenter_corva,,1500,gallons/day,assumed,"Company figure, via 806connect.com/data-centers",,Original source not checked
+datacenter_mid,,300000,gallons/day,assumed,"HARC study, secondhand",,Original source not checked
+datacenter_large,,4500000,gallons/day,assumed,"HARC study, secondhand",,Original source not checked
