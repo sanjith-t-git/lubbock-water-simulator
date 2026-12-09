@@ -1,0 +1,7 @@
+forecast,range,mean,count
+"Each month, 1 year ahead",80,0.875,168
+"Each month, 1 year ahead",95,0.958,168
+"Yearly average, 1 year ahead",80,0.857,14
+"Yearly average, 1 year ahead",95,1.0,14
+"Yearly average, 5 years ahead",80,1.0,10
+"Yearly average, 5 years ahead",95,1.0,10

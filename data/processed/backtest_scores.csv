@@ -1,0 +1,22 @@
+test,model,MAE (MGD),MAPE (%),Bias (MGD)
+"1 year ahead, monthly",Same month last year,4.144,11.666,0.799
+"1 year ahead, monthly",Seasonal average,3.28,9.419,0.796
+"1 year ahead, monthly",Regression: weather + trend,3.753,10.633,-2.261
+"1 year ahead, monthly",Regression: weather + 2007 step,2.968,8.624,1.121
+"1 year ahead, monthly",Regression: weather + 2007 step + trend,3.025,8.41,-0.95
+"1 year ahead, monthly",SARIMAX,3.025,8.417,-0.946
+"1 year ahead, monthly",Gradient boosting,2.819,7.983,0.018
+"1 year ahead, monthly, weather known",Same month last year,4.144,11.666,0.799
+"1 year ahead, monthly, weather known",Seasonal average,3.28,9.419,0.796
+"1 year ahead, monthly, weather known",Regression: weather + trend,2.934,8.235,-1.544
+"1 year ahead, monthly, weather known",Regression: weather + 2007 step,2.988,8.399,1.995
+"1 year ahead, monthly, weather known",Regression: weather + 2007 step + trend,2.387,6.53,-0.078
+"1 year ahead, monthly, weather known",SARIMAX,2.387,6.531,-0.083
+"1 year ahead, monthly, weather known",Gradient boosting,2.508,7.123,0.967
+"5 years ahead, yearly average",Same month last year,3.497,10.187,2.155
+"5 years ahead, yearly average",Seasonal average,2.928,8.547,2.317
+"5 years ahead, yearly average",Regression: weather + trend,3.745,10.4,-3.745
+"5 years ahead, yearly average",Regression: weather + 2007 step,2.309,6.688,2.309
+"5 years ahead, yearly average",Regression: weather + 2007 step + trend,1.549,4.298,-0.88
+"5 years ahead, yearly average",SARIMAX,1.527,4.237,-0.863
+"5 years ahead, yearly average",Gradient boosting,1.887,5.552,1.542
