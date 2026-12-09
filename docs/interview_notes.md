@@ -54,3 +54,19 @@ gallons) than the assumed cost to serve them ($2.00). If they cause new supply t
 - Get metered use from a running data center.
 - Model the household share of costs from a city rate study.
 - Add how people cut back during water restrictions.
+
+## The website
+**Why not Streamlit?** The first version used it. A full-screen 3D map with a playable timeline needs code that
+runs in the browser, so the site is now plain JavaScript and three.js. It's only static files, so it needs no
+server.
+
+**How does it show 3,000 simulations without loading them?** City demand is use per person times population,
+and population is the same in every simulation. So a percentile of use per person, times population, is exactly
+that percentile of demand. Adding a data center shifts every future by the same amount. The site loads
+percentiles in steps of 0.5 and estimates the shortfall chance between them.
+
+**How do you know the JavaScript is right?** Python writes six test scenarios with its answers, and
+`npm test` checks supply, demand, shortfall chance, busiest day and bills against them.
+
+**What on the map is approximate?** Pipelines, well fields and Lake 7 were traced from the regional plan's maps.
+Long stretches the plan doesn't show are straight lines. The data center's location isn't a real site.

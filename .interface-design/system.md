@@ -19,3 +19,14 @@
 - Colors: `.streamlit/config.toml` and `app/charts.py`. Change both together
 - Gaps between sections: `st.space("medium")`
 - Chart axes that don't start at zero: the water fill fades out, so it doesn't imply a total
+
+## Website (`web/`)
+The rules above apply. These values replace the Streamlit ones:
+- **The map is the focus.** Full-screen 3D scene, the answer at top left, scenario at right, timeline below
+- **One height scale** for every column and ring, so heights can be compared. Pipe width follows flow
+- The timeline slider is the supply and demand chart itself, not a separate control
+- Units are million gallons a day everywhere. Always say "average day" or "busiest day"
+- Dashed means planned. Motion means water moving; vapor appears only for cooling that evaporates water
+- Colors: `:root` in `web/src/style.css` and `THEMES` in `web/src/scene.js`. Change both together
+- Panels over the map have a soft shadow and 12px corners. Reading pages use borders only
+- Must work with a keyboard, on a phone, with reduced motion, and without WebGL

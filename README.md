@@ -43,7 +43,7 @@ would use. This is arithmetic from stated assumptions, not a rate forecast.
 | Average error (MAPE) | 1 year ahead, monthly | 5 years ahead, yearly |
 |---|---|---|
 | Same month last year | 11.7% | 10.2% |
-| Seasonal average | 9.4% | 8.6% |
+| Seasonal average | 9.4% | 8.5% |
 | **Regression (chosen)** | **8.4%** | **4.3%** |
 | SARIMAX | 8.4% | 4.2% |
 | Gradient boosting | 8.0% | 5.6% |
@@ -54,36 +54,49 @@ The 80% range contained 88% of months, and the 95% range contained 96%, so the r
 54,152. The plan assumes faster growth and 156 gallons per person a day (135 in 2025), and prepares for a
 dry year.
 
+## The map
+Counties, roads, cities and existing lakes are Census Bureau shapes. Pipelines, well fields and Lake 7 were
+traced by hand from maps in the regional plan, accurate to about a mile. Stretches the plan doesn't map are
+drawn as straight lines. Data centers are placed for illustration only.
+
 ## Limits
 - No Lubbock data center has published metered water use. Those figures are assumed from studies.
 - Tests reach five years ahead. Nothing here can confirm a forecast to 2050.
 - The 2007 drop was added after looking at the data, so past-year scores are a little optimistic.
 - Not included: power, jobs, taxes, groundwater modeling, and how people respond to shortages.
 
-The app's **Assumptions and limits** page has the full list. Every cited figure is in
+The **Sources** page has the full list. Every cited figure is in
 [data/reference.csv](data/reference.csv), labeled measured, modeled or assumed.
 
 ## Run it
-Needs Python 3.11+.
+The website is a 3D map built with three.js. It needs Node 20.19+ or 22.12+, and no Python server: forecasts
+are computed ahead of time.
+
+```
+cd web
+npm install
+npm run dev      # or: npm run build, which puts a static site in web/dist
+npm test         # checks the website's math against Python's answers
+```
+
+To rebuild everything from the original sources (needs Python 3.11+ and `curl`):
 
 ```
 python3.11 -m venv .venv
-.venv/bin/pip install -r requirements.txt -e .
-.venv/bin/streamlit run app/main.py
-```
-
-To rebuild everything from the original sources (needs `curl`):
-
-```
+.venv/bin/pip install -r requirements.txt -e ".[web]"
 .venv/bin/python scripts/download.py       # raw files, with checksums in data/raw/manifest.csv
 .venv/bin/python scripts/build_dataset.py  # monthly table
 .venv/bin/python scripts/run_backtest.py   # model comparison
 .venv/bin/python scripts/fit_final.py      # simulated futures
+.venv/bin/python scripts/build_web_data.py # forecasts for the website, and test cases
+.venv/bin/python scripts/build_web_map.py  # map shapes
 .venv/bin/pytest
 ```
 
 ## Layout
-- `app/` the website. City proposals are explained in `app/proposals.py`; **update it after each council vote**
+- `web/` the website. City proposals are explained in `web/src/content.js`; **update it after each council vote**
+- `app/` an earlier Streamlit version (`.venv/bin/streamlit run app/main.py`), with its own copy of that
+  text in `app/proposals.py`
 - `src/lubbock_water/` data loading, models, backtests, simulation, scenarios and costs
 - `docs/` [data check](docs/data_check.md), [data center presets](docs/presets.md),
   [interview notes](docs/interview_notes.md)
