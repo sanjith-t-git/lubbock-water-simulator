@@ -71,3 +71,11 @@ def test_household_bill_and_fee():
     assert costs.household_bill(8000, rates) == pytest.approx(19.40 + 4 * 4.14 + 3 * 7.22)
     assert costs.reservation_fee(99_999) == 0
     assert costs.reservation_fee(100_000) == pytest.approx(3005, abs=1)
+
+
+def test_gaps_show_when_a_project_only_pauses_a_shortage(sims):
+    s = Scenario(DataCenters(1, 1_427_000), projects={"lake7": 2034})
+    gaps = annual_outlook(s, sims).gaps()
+    assert gaps[0] == (2032, 2033)  # closed by Lake 7 in 2034
+    assert len(gaps) == 2 and gaps[1][1] == 2050
+    assert annual_outlook(Scenario(), sims).gaps() == [(2036, 2050)]

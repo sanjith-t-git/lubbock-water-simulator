@@ -108,6 +108,13 @@ class Outlook:
         over = self.percentile(q) > self.limit
         return int(YEARS[over.argmax()]) if over.any() else None
 
+    def gaps(self, q=50):
+        """Every stretch of years above the limit, as (first, last). A new project can close a
+        gap that later reopens, so the first year alone can mislead."""
+        over = np.concatenate([[False], self.percentile(q) > self.limit, [False]])
+        edges = np.flatnonzero(over[1:] != over[:-1])
+        return [(int(YEARS[a]), int(YEARS[b - 1])) for a, b in zip(edges[::2], edges[1::2])]
+
 
 def annual_outlook(s: Scenario, sims):
     return Outlook(gpd_to_afy(city_gpd(s, sims) + s.centers.potable_gpd()), supply(s))
