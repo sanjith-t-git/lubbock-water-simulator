@@ -3,7 +3,7 @@ name = "lubbock-water"
 version = "0.1.0"
 description = "Lubbock water supply and data center scenario simulator"
 requires-python = ">=3.11"
-dependencies = ["numpy", "pandas", "plotly", "scikit-learn", "statsmodels", "streamlit"]
+dependencies = ["numpy", "pandas", "scikit-learn", "statsmodels"]
 
 [project.optional-dependencies]
 dev = ["pytest"]

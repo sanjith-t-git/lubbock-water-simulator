@@ -95,8 +95,6 @@ python3.11 -m venv .venv
 
 ## Layout
 - `web/` the website. City proposals are explained in `web/src/content.js`; **update it after each council vote**
-- `app/` an earlier Streamlit version (`.venv/bin/streamlit run app/main.py`), with its own copy of that
-  text in `app/proposals.py`
 - `src/lubbock_water/` data loading, models, backtests, simulation, scenarios and costs
 - `docs/` [data check](docs/data_check.md), [data center presets](docs/presets.md),
   [interview notes](docs/interview_notes.md)
