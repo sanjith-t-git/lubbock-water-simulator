@@ -1,8 +1,9 @@
 // One place for everything the visitor can change. Settings are also kept in the page address, so a
 // scenario can be shared by copying the link.
 
+// Start with no data centers, so the first answer visitors see is neutral.
 export const DEFAULTS = {
-  rule: false, preset: "large_evaporative", count: 1, mw: null, cooling: null, level: null,
+  rule: false, preset: "none", count: 1, mw: null, cooling: null, level: null,
   start: 2028, ramp: 3, reclaimed: 0, peak: null,
   growth: 1.1, weather: "typical", trend: "range", cut: 0,
   lake7: false, lake7_year: 2034, lake7_yield: 8300,
