@@ -6,6 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 RAW = Path(__file__).resolve().parents[2] / "data" / "raw"
+PROCESSED = RAW.parent / "processed"
 
 PWS_ID = "TX1520002"
 SURVEY_NO = "0518000"  # TWDB's ID for TX1520002 (see twdb/survey_status.csv)
