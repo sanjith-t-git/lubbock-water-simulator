@@ -9,13 +9,13 @@ const data = JSON.parse(readFileSync(new URL("../public/data.json", import.meta.
 const run = (changes) => results(data, valid(data, { ...DEFAULTS, ...changes }));
 
 test("a gap that Lake 7 closes is reported as temporary", () => {
-  const [main, second] = headline(run({ lake7: true }));
+  const [main, second] = headline(run({ preset: "large_evaporative", lake7: true }));
   assert.match(main, /from 2032 to 2033 and from 2046 on/);
   assert.match(second, /from 2048 on/);
 });
 
-test("no data centers", () => {
-  assert.deepEqual(headline(run({ preset: "none" })),
+test("the site opens with no data centers", () => {
+  assert.deepEqual(headline(run({})),
     ["Water demand could pass supply around 2036", "Without any new data centers."]);
 });
 

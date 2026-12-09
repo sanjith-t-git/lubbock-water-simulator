@@ -6,7 +6,9 @@ position on whether data centers should be approved.
 
 **[Open the simulator](https://sanjith-t-git.github.io/lubbock-water-simulator/)**
 
-[![3D map of Lubbock's water sources in 2040, with supply and demand columns, a scenario panel and a timeline](docs/website.png)](https://sanjith-t-git.github.io/lubbock-water-simulator/)
+[![3D map of Lubbock's water sources in 2040 with a large evaporative data center added, showing supply and demand columns, a scenario panel and a timeline](docs/website.png)](https://sanjith-t-git.github.io/lubbock-water-simulator/)
+
+*Shown: 2040, with a large evaporative data center added. The site opens with none.*
 
 ## What it shows
 With recent population growth (1.1% a year), typical weather, and no new supply projects:
