@@ -1,8 +1,12 @@
 # Lubbock Water and Data Center Simulator
 
 How would data centers change Lubbock's water supply outlook, and what could that mean for household
-water bills? This app lets anyone try scenarios and see the assumptions behind them. It takes no
+water bills? This site lets anyone try scenarios and see the assumptions behind them. It takes no
 position on whether data centers should be approved.
+
+**[Open the simulator](https://sanjith-t-git.github.io/lubbock-water-simulator/)**
+
+[![3D map of Lubbock's water sources in 2040, with supply and demand columns, a scenario panel and a timeline](docs/website.png)](https://sanjith-t-git.github.io/lubbock-water-simulator/)
 
 ## What it shows
 With recent population growth (1.1% a year), typical weather, and no new supply projects:
@@ -92,6 +96,8 @@ python3.11 -m venv .venv
 .venv/bin/python scripts/build_web_map.py  # map shapes
 .venv/bin/pytest
 ```
+
+Pushing a change in `web/` to `main` tests and republishes the site (`.github/workflows/pages.yml`).
 
 ## Layout
 - `web/` the website. City proposals are explained in `web/src/content.js`; **update it after each council vote**
