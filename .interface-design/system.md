@@ -10,18 +10,12 @@
   not suggest data centers are good or bad.
 - **Sentences, not number boxes.** Key figures are bold inside plain sentences.
 - **Label lines directly** and mark every year demand rises above supply.
-- Main choices sit on the page. Details go in the side panel, inside expanders.
 
 ## Values
-- Headings: Overpass 700, 40 / 24 / 20px (h1 is 28px on phones). Body: Public Sans 16px
-- Text width: 44rem. Page width: 68rem
-- Depth: thin borders only, no shadows. Corners: 6px. Side panel matches the page background
-- Colors: `.streamlit/config.toml` and `app/charts.py`. Change both together
-- Gaps between sections: `st.space("medium")`
+- Headings: Overpass. Body: Public Sans. Sizes are in `web/src/style.css`
 - Chart axes that don't start at zero: the water fill fades out, so it doesn't imply a total
 
-## Website (`web/`)
-The rules above apply. These values replace the Streamlit ones:
+## Layout and motion
 - **The map is the focus.** Full-screen 3D scene, the answer at top left, scenario at right, timeline below
 - **One height scale** for every column and ring, so heights can be compared. Pipe width follows flow
 - The timeline slider is the supply and demand chart itself, not a separate control
