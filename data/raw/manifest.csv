@@ -1,4 +1,13 @@
 file,url,downloaded_utc,bytes,sha256
+census/map/cb_2024_us_county_500k.zip,https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip,2026-12-09T00:40:07+00:00,11626066,da4051717caec55c75e3748c3608c2a3dbde8d1ff401bbaf4f952e3c3fb63ef1
+census/map/tl_2024_48169_areawater.zip,https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_48169_areawater.zip,2026-12-09T00:40:09+00:00,450443,c899203eab94dcf10424b755e7d8a77056812cfbfd9479db56b1a67a286d1c02
+census/map/tl_2024_48233_areawater.zip,https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_48233_areawater.zip,2026-12-09T00:40:10+00:00,45668,3430ccf5f1e698ab953790f601d51f98cc0f2911261d2f326f703b393924c1c3
+census/map/tl_2024_48263_areawater.zip,https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_48263_areawater.zip,2026-12-09T00:40:09+00:00,40920,b786fde6c102b6ea13e43c3333201d41e50ef69158b4dabad42bc505f8ed0648
+census/map/tl_2024_48303_areawater.zip,https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_48303_areawater.zip,2026-12-09T00:40:10+00:00,292494,acb251b36734211ee822b5a2c2e7a0c148374a4749396b3af90450009ce31ca0
+census/map/tl_2024_48341_areawater.zip,https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_48341_areawater.zip,2026-12-09T00:40:10+00:00,49716,b4e57488d0d8aae187c747c211a36a6bce9f4e69d3a1d27fa64a5c819359a989
+census/map/tl_2024_48375_areawater.zip,https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_48375_areawater.zip,2026-12-09T00:40:10+00:00,100149,b309f2429ed2de3e0b46eeaa3b13213a45dc1628b508a66c02aea0009d2d33dc
+census/map/tl_2024_48_place.zip,https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_48_place.zip,2026-12-09T00:40:09+00:00,9717329,0388b08a708a1a3ada0ab594b0a574e9ab65654d00cb0c56369f55661cf8439d
+census/map/tl_2024_48_prisecroads.zip,https://www2.census.gov/geo/tiger/TIGER2024/PRISECROADS/tl_2024_48_prisecroads.zip,2026-12-09T00:40:08+00:00,12116733,4ca11d057b55b29409110f22e2f8bee9c134bfd6fb9b70c557116ba09895c285
 census/sub-est00int.csv,https://www2.census.gov/programs-surveys/popest/datasets/2000-2010/intercensal/cities/sub-est00int.csv,2026-12-08T23:30:21+00:00,9015719,401fe5599b9dbbba53baefad5b2e9736b87026e1756d40db72d747107e3fda6c
 census/sub-est1990s_tx.txt,https://www2.census.gov/programs-surveys/popest/tables/1990-2000/2000-subcounties-evaluation-estimates/sc2000f_tx.txt,2026-12-08T23:30:20+00:00,533978,0d2645c5b2f6c4eec82bb3d530b2779950339a65df0889d9ad488ec23f7ecd7a
 census/sub-est2020int.csv,https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/intercensal/cities/sub-est2020int.csv,2026-12-08T23:30:22+00:00,9346716,b2c63bc23d9a2de337b8c197d569b506fef10b372c8f6c46f7c23cba8284c09e

@@ -25,6 +25,13 @@ TWDB = "https://www3.twdb.texas.gov/apps/reports/"
 TWDB_VIEWER = TWDB + "Views/Report/ViewReport.aspx"
 CLIMDIV = "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/"
 CENSUS = "https://www2.census.gov/programs-surveys/popest/"
+TIGER = "https://www2.census.gov/geo/tiger/"
+# Counties, main roads, cities, and lakes in Garza, Kent, Lubbock, Hutchinson, Moore and Potter
+MAP_FILES = ["GENZ2024/shp/cb_2024_us_county_500k.zip",
+             "TIGER2024/PRISECROADS/tl_2024_48_prisecroads.zip",
+             "TIGER2024/PLACE/tl_2024_48_place.zip",
+             *(f"TIGER2024/AREAWATER/tl_2024_48{c}_areawater.zip"
+               for c in ("169", "263", "303", "233", "341", "375"))]
 REPORT_YEARS = range(2016, 2025)  # years offered by TWDB's GPCD and connection reports
 
 
@@ -127,6 +134,8 @@ def sources():
         CENSUS + "datasets/2010-2020/intercensal/cities/sub-est2020int.csv")
     yield "census/sub-est2025.csv", b"Lubbock city", direct(
         CENSUS + "datasets/2020-2025/cities/totals/sub-est2025.csv")
+    for path in MAP_FILES:
+        yield f"census/map/{path.split('/')[-1]}", b"PK", direct(TIGER + path)
     yield "plan/RegionO_2026_RWP.pdf", b"%PDF", direct(
         "https://www.twdb.texas.gov/waterplanning/rwp/plans/2026/O/RegionO_2026_RWP.pdf")
     yield "plan/lubbock_2026_bond_pos.pdf", b"%PDF", direct(
