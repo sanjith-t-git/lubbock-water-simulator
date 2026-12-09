@@ -59,9 +59,22 @@ plan_demand_lubbock_only,2050,63949,acre-feet/year,modeled,Final 2026 Llano Esta
 plan_demand_lubbock_only,2060,71414,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
 plan_demand_lubbock_only,2070,79414,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
 plan_demand_lubbock_only,2080,87986,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 2-11, p. 2-19",
+plan_project_crmwa_expansion,2030,10299,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_crmwa_expansion,2040,14980,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_crmwa_expansion,2050,16213,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_crmwa_expansion,2060,16374,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_crmwa_expansion,2070,15347,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_crmwa_expansion,2080,15621,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_potable_reuse,2030,9274,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_potable_reuse,2040,9274,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_potable_reuse,2050,9274,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_potable_reuse,2060,9274,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_potable_reuse,2070,9274,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
+plan_project_potable_reuse,2080,9274,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),Table 5-107,Recommended project; not built
 lake7_facilities_cost,,304865000,Sept 2023 USD,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",
 lake7_total_cost,,482917000,Sept 2023 USD,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",
 lake7_annual_cost,,34398000,Sept 2023 USD/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",Includes debt service at 3.5% (20 yr; 40 yr for the reservoir) and operations
+lake7_operating_cost,,6405000,Sept 2023 USD/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82","Operations, maintenance and energy"
 lake7_yield_plan,,8300,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Table 5-22, p. 5-82",State-required water availability model
 lake7_yield_city,,11975,acre-feet/year,modeled,Final 2026 Llano Estacado Regional Water Plan (Oct 2025),"Comment responses, PDF p. 1010",City's figure from its 2025 supply plan; counts playa stormwater
 lake7_total_cost_city,2026,528450000,USD,modeled,"Lubbock Lights, Dec 8, 2026",https://lubbocklights.com/lubbock-city-council-dec-8-2026/,"City estimate, as reported"
@@ -80,6 +93,7 @@ peak_day_use,2025,50189000,gallons/day,measured,"City of Lubbock Water & Wastewa
 peak_supply_capacity,2025,71350000,gallons/day,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)",p. 11,City-stated. Table 2 of the same document lists 127.0 MGD production capacity; unexplained
 water_treated,2025,13330000000,gallons/year,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)",p. 11,
 water_meters,2025,104042,meters,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 2, p. A-1","All classes, not households"
+single_family_connections,2024,84218,connections,measured,TWDB Historical Categorical Connections and Volumes report,Survey no. 0518000,
 rate_base_3_4_inch,2024-10-01,18.75,USD/month,measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
 rate_0_1000,2024-10-01,0,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
 rate_1001_5000,2024-10-01,4.1,"USD/1,000 gal",measured,"City of Lubbock Water & Wastewater Revenue Bonds, Preliminary Official Statement (Mar 17, 2026)","Table 6, p. A-3","Replaced Oct 1, 2026"
