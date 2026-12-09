@@ -7,6 +7,7 @@ dependencies = ["numpy", "pandas", "plotly", "scikit-learn", "statsmodels", "str
 
 [project.optional-dependencies]
 dev = ["pytest"]
+web = ["pyshp", "shapely"]  # only to rebuild the website's map
 
 [build-system]
 requires = ["setuptools>=68"]
