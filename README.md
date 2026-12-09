@@ -1,25 +1,92 @@
 # Lubbock Water and Data Center Simulator
 
-How would data centers change Lubbock's water supply outlook, and what could that mean for
-household water costs? This tool shows scenarios and their assumptions. It takes no position on
-whether data centers should be approved.
+How would data centers change Lubbock's water supply outlook, and what could that mean for household
+water bills? This app lets anyone try scenarios and see the assumptions behind them. It takes no
+position on whether data centers should be approved.
 
-**Status:** Day 1 of 7 done (data check). No forecasts yet. See [docs/data_check.md](docs/data_check.md).
+## What it shows
+With recent population growth (1.1% a year), typical weather, and no new supply projects:
+
+| One data center, starting 2028 | Gallons per day | Middle forecast passes supply | Chance of shortfall in 2035 | Monthly household bill* |
+|---|---|---|---|---|
+| None | 0 | 2036 | 48% | |
+| Project Infrared, as proposed (27 MW) | 1,500 | 2036 | 48% | No real change |
+| Large, sealed loop (100 MW) | 76,000 | 2036 | 50% | −$0.05 to +$0.13 |
+| Large, evaporative cooling (100 MW) | 1.4 million | 2032 | 66% | −$0.91 to +$2.49 |
+| Giant campus, evaporative cooling (540 MW) | 7.7 million | 2029 | 100% | −$4.91 to +$12.74 |
+
+- **Supply gets tight even without data centers**, as the city grows and existing sources shrink.
+- **Cooling type makes a big difference.** The same 100 MW center uses about 19 times
+  more water with evaporative cooling than with a sealed loop.
+- **The dates are uncertain.** Without data centers, the crossing year ranges from 2027 to 2044 (10th to
+  90th percentile of simulated demand).
+- **New supply changes the picture.** With Lake 7 in service in 2034, the crossing without data centers
+  moves from 2036 to 2048.
+
+Only Infrared is an actual Lubbock proposal; the other rows are what-if cases.
+
+\* First number: new supply would be built anyway. Second: data centers cause the share of Lake 7 they
+would use. This is arithmetic from stated assumptions, not a rate forecast.
+
+## How it works
+1. **Data.** Monthly city water intake (Texas Water Development Board), weather and drought (NOAA),
+   population (Census), and supply (2026 regional water plan), for 2000-2025.
+2. **Demand model.** Linear regression on the log of gallons per person per day, using month, temperature,
+   rain, drought, a drop in 2007 and a slow trend.
+3. **Testing.** Train on the past, forecast ahead, move forward a year, repeat. Future weather is treated as
+   unknown. A test confirms that changing future data never changes a forecast.
+4. **Simulation.** 3,000 possible futures to 2050 that vary weather, model error, the trend and habits.
+5. **Scenarios.** Yearly demand against supply, and the busiest day against daily capacity, checked
+   separately.
+6. **Cost.** Loan payments, running costs and data center payments, shared among households.
+
+| Average error (MAPE) | 1 year ahead, monthly | 5 years ahead, yearly |
+|---|---|---|
+| Same month last year | 11.7% | 10.2% |
+| Seasonal average | 9.4% | 8.6% |
+| **Regression (chosen)** | **8.4%** | **4.3%** |
+| SARIMAX | 8.4% | 4.2% |
+| Gradient boosting | 8.0% | 5.6% |
+
+The 80% range contained 88% of months, and the 95% range contained 96%, so the ranges are slightly wide.
+
+**Compared with the regional plan:** our middle forecast for 2030 is about 41,100 acre-feet; the plan's is
+54,152. The plan assumes faster growth and 156 gallons per person a day (135 in 2025), and prepares for a
+dry year.
+
+## Limits
+- No Lubbock data center has published metered water use. Those figures are assumed from studies.
+- Tests reach five years ahead. Nothing here can confirm a forecast to 2050.
+- The 2007 drop was added after looking at the data, so past-year scores are a little optimistic.
+- Not included: power, jobs, taxes, groundwater modeling, and how people respond to shortages.
+
+The app's **Assumptions and limits** page has the full list. Every cited figure is in
+[data/reference.csv](data/reference.csv), labeled measured, modeled or assumed.
 
 ## Run it
-Needs Python 3.11+ and `curl`.
+Needs Python 3.11+.
 
 ```
 python3.11 -m venv .venv
 .venv/bin/pip install -r requirements.txt -e .
-.venv/bin/python scripts/download.py
+.venv/bin/streamlit run app/main.py
+```
+
+To rebuild everything from the original sources (needs `curl`):
+
+```
+.venv/bin/python scripts/download.py       # raw files, with checksums in data/raw/manifest.csv
+.venv/bin/python scripts/build_dataset.py  # monthly table
+.venv/bin/python scripts/run_backtest.py   # model comparison
+.venv/bin/python scripts/fit_final.py      # simulated futures
 .venv/bin/pytest
 ```
 
 ## Layout
-- `scripts/download.py` fetches every source and records its URL, date and checksum in `data/raw/manifest.csv`
-- `src/lubbock_water/` has unit conversions and data loaders
-- `data/reference.csv` has every cited figure with its source, page and label (measured, modeled or assumed)
+- `app/` the website. City proposals are explained in `app/proposals.py`; **update it after each council vote**
+- `src/lubbock_water/` data loading, models, backtests, simulation, scenarios and costs
+- `docs/` [data check](docs/data_check.md), [data center presets](docs/presets.md),
+  [interview notes](docs/interview_notes.md)
 
 ## License
 Code is under the [MIT License](LICENSE). Data in `data/raw/` comes from the agencies listed in

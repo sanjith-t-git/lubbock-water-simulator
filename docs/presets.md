@@ -48,7 +48,8 @@ water-cooled. What matters is how heat leaves the building, so the presets are n
 
 **Why these sizes**
 - **27 MW:** Project Infrared's stated maximum (it would start at 6 MW). Proposed, not yet certain.
-- **100 MW:** the size the city suggested for "large-scale". One news report gives 75 MW.
+- **100 MW:** the size the city first suggested for "large-scale". The draft ordinance instead uses the
+  state's "large load" definition (reported as 75 MW), and/or 100,000 gal/day.
 - **540 MW:** Project Caprock, under construction near Abernathy. It is in Hale County and is not a
   Lubbock project; this asks what one that size would mean on city water. Treat it as a stress test.
 
@@ -63,10 +64,10 @@ gal/day, within the range these presets cover.
 - The sources measure MW differently (computing load or whole site). The ranges are wide partly
   for that reason.
 - Evaporative and hybrid cooling use more water in summer. The peak-day check needs its own
-  factor, to be set on Day 4.
+  factor: 1.0 sealed, 1.5 evaporative, 6.5 hybrid (assumed, adjustable in the app).
 - Water used to generate the electricity is not counted; it mostly isn't Lubbock city water.
 - The city's fee example ($2,264 a month at 100,000 gal/day) doesn't match our calculation from the
-  October 2026 rate ($3,005). Check the ordinance text before using the fee in the calculator.
+  October 2026 rate ($3,005). The app follows the ordinance text and shows both figures.
 
 ## Sources
 - https://lubbocklights.com/lubbock-city-council-dec-8-2026/ (fee adopted)
