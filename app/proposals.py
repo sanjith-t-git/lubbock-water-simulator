@@ -88,7 +88,7 @@ SOURCES = """
 """
 
 
-@st.dialog("What is Lubbock deciding about data centers?", width="large")
+@st.dialog("What is Lubbock deciding about data centers?", width="medium")
 def explain():
     st.markdown(
         "Data centers are buildings full of computers. The computers get hot, and some cooling "
@@ -96,9 +96,9 @@ def explain():
         "where they can be built. There are **three separate measures**:")
     st.markdown(
         "| Measure | Status | What it affects |\n|---|---|---|\n"
-        "| Water reservation fee | ✅ Passed Dec 8 | Cost to developers |\n"
-        "| Cooling and zoning rules | ⏳ Vote Jan 26, 2027 | Water use, location, noise |\n"
-        "| 90-day pause | ⏳ Hearing Dec 10 | Timing |")
+        "| Water reservation fee | **Passed** Dec 8 | Cost to developers |\n"
+        "| Cooling and zoning rules | Not decided: vote Jan 26, 2027 | Water use, location, noise |\n"
+        "| 90-day pause | Not decided: hearing Dec 10 | Timing |")
     tabs = st.tabs(["Water fee", "Cooling and zoning rules", "90-day pause", "Projects"])
     for tab, text in zip(tabs, (FEE, RULES, PAUSE, PROJECTS)):
         tab.markdown(text)

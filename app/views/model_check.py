@@ -18,19 +18,16 @@ def value(test, model, column="MAPE (%)"):
 
 
 ONE, KNOWN, FIVE = scores["test"].unique()
-st.title("How good is the forecast?")
-st.markdown("We tested each model on years it hadn't seen: train on the past, predict ahead, compare "
-            "with what happened, then move forward a year and repeat.")
-a, b, d = st.columns(3)
-a.metric("Typical error, 1 year ahead", f"{value(ONE, CHOSEN):.1f}%", border=True,
-         help="Average error for a single month, without knowing the weather in advance.")
-b.metric("Typical error, 5 years ahead", f"{value(FIVE, CHOSEN):.1f}%", border=True,
-         help="Average error for a yearly average. Yearly averages are easier than single months.")
 inside = cover[(cover["range"] == 80) & cover["forecast"].str.startswith("Each month")]["mean"].iloc[0]
-d.metric("Months inside the 80% range", f"{inside:.0%}", border=True,
-         help="Close to 80% is ideal. Higher means the ranges are a little too wide.")
+st.title(f"One year ahead, the forecast is off by about {value(ONE, CHOSEN):.0f}% in a typical month",
+         anchor=False)
+st.markdown(f"We tested it on years it hadn't seen: train on the past, predict ahead, compare with what "
+            f"happened, then move forward a year and repeat. The weather wasn't known in advance. "
+            f"For a yearly average five years ahead, which is easier to predict than a single month, it "
+            f"was off by **{value(FIVE, CHOSEN):.1f}%**. The 80% range held **{inside:.0%}** of months, so "
+            f"the ranges are slightly wide.")
 
-st.markdown("#### Forecast one year ahead, compared with what happened")
+st.subheader("Forecasts compared with what happened", anchor=False)
 fig = go.Figure()
 fig.add_scatter(x=ranges["month"], y=ranges["high"], mode="lines", line_width=0, showlegend=False,
                 hoverinfo="skip")
@@ -38,14 +35,17 @@ fig.add_scatter(x=ranges["month"], y=ranges["low"], mode="lines", line_width=0, 
                 fillcolor=c["band"], name="80% range", customdata=ranges["high"],
                 hovertemplate="%{y:.1f} to %{customdata:.1f}")
 fig.add_scatter(x=ranges["month"], y=ranges["middle"], mode="lines", name="Forecast",
-                line=dict(color=c["with"], width=2), hovertemplate="%{y:.1f}")
+                line=dict(color=c["muted"], width=2, dash="dot"), hovertemplate="%{y:.1f}")
 fig.add_scatter(x=ranges["month"], y=ranges["actual"], mode="lines", name="Actual",
-                line=dict(color=c["without"], width=2), hovertemplate="%{y:.1f}")
-charts.show(charts.style(fig, "Million gallons per day"), "backtest")
+                line=dict(color=c["ink"], width=2), hovertemplate="%{y:.1f}")
+charts.style(fig, "Million gallons per day").update_layout(
+    showlegend=True, legend=dict(orientation="h", x=0, y=-0.1, yanchor="top"))
+charts.show(fig, "backtest")
 st.caption("Each year was forecast using only earlier data. Actual use is measured (Texas Water "
            "Development Board); forecasts are modeled.")
 
-st.markdown("#### Why this model?")
+st.space("medium")
+st.subheader("Why this model?", anchor=False)
 table = scores.pivot(index="model", columns="test", values="MAPE (%)")[[ONE, FIVE, KNOWN]]
 table = table.loc[scores["model"].unique()].reset_index()
 table["model"] = table["model"].where(table["model"] != CHOSEN, "✔ " + CHOSEN)
@@ -61,18 +61,18 @@ st.markdown(
     "they were trained on. **SARIMAX** scored almost the same as the regression but is harder to "
     "explain, so we kept the simpler one.")
 
-st.markdown("#### Water use per person dropped in 2007")
+st.space("medium")
+st.subheader("Water use per person dropped in 2007", anchor=False)
 yearly = monthly.assign(year=monthly["month"].dt.year)
 yearly = yearly.groupby("year").apply(
     lambda g: g["gallons"].sum() / (g["population"] * g["days"]).sum(), include_groups=False)
 fig = go.Figure(go.Scatter(x=yearly.index, y=yearly, mode="lines+markers", name="Use per person",
-                           line=dict(color=c["with"], width=2), marker_size=8,
+                           line=dict(color=c["ink"], width=2), marker_size=8,
                            hovertemplate="%{y:.0f} gallons a day"))
 charts.style(fig, "Gallons per person per day", 330).update_yaxes(rangemode="tozero")
 fig.add_vline(x=2006.5, line=dict(color=c["muted"], width=1, dash="dot"))
 fig.add_annotation(x=2006.7, y=215, text="City starts charging more for heavier use", showarrow=False,
                    xanchor="left", font=dict(color=c["muted"], size=13))
-fig.update_layout(showlegend=False)
 charts.show(fig, "per_person")
 st.caption("We tested a drop at every January and July from 2002 to 2019, and January 2007 fit best. "
            "The timing matches the new rates, but that doesn't prove they caused it. The 2011 peak "

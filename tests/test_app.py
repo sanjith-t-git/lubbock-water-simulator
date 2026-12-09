@@ -23,7 +23,7 @@ def test_page_loads(page):
 
 
 def pick(at, rule, preset):
-    at.radio(key="rule").set_value(rule).run()
+    at.segmented_control(key="rule").set_value(rule).run()
     at.selectbox(key=f"preset_{rule != TODAY}").set_value(preset).run()
     assert not at.exception, at.exception
     return at
@@ -51,4 +51,15 @@ def test_headline_reports_temporary_gap():
     at = run()
     at.checkbox(key="lake7").check().run()
     assert not at.exception
-    assert "from 2032 to 2033" in at.subheader[0].value
+    assert "from 2032 to 2033" in at.title[0].value
+
+
+def test_settings_survive_a_visit_to_another_page():
+    at = run()
+    at.slider(key="growth").set_value(2.0).run()
+    pick(at, TODAY, "Project Infrared, as proposed")
+    at.switch_page(PAGES[2]).run()
+    at.switch_page(PAGES[0]).run()
+    assert at.slider(key="growth").value == 2.0
+    assert at.selectbox(key="preset_False").value == "Project Infrared, as proposed"
+    assert not at.warning and not at.exception
