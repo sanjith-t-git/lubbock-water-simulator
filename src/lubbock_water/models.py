@@ -11,7 +11,7 @@ import statsmodels.api as sm
 from sklearn.ensemble import GradientBoostingRegressor
 
 NORMAL_YEARS = 30  # weather "normals" use the 30 years before the origin
-BREAK = pd.Timestamp("2007-01-01")  # use per person dropped; see docs/model_notes.md
+BREAK = pd.Timestamp("2007-01-01")  # use per person dropped; see docs/interview_notes.md
 WARM = range(4, 11)  # April-October: irrigation season
 PEAK_SEASON = range(5, 10)
 
