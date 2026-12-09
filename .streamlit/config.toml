@@ -1,0 +1,10 @@
+# Both sections are needed: with only [theme], Streamlit draws a light page for visitors whose
+# system is dark, but still reports "dark" to the charts.
+[theme.light]
+primaryColor = "#1b64be"
+
+[theme.dark]
+primaryColor = "#338ced"
+
+[browser]
+gatherUsageStats = false
